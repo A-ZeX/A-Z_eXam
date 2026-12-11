@@ -2,7 +2,7 @@
   "app": "A-ZeX",
   "cloud_exam_url": "https://azex-thi.zennguyenaic.workers.dev",
   "template_sheet_copy_url": "https://docs.google.com/spreadsheets/d/12zyR-g0jqeNDhqbVyc4o2izsZ0ArkHFrzdhQI9sPerI/copy",
-  "latest_version": "v3.0.2",
+  "latest_version": "v3.0.3",
   "download_url": "https://github.com/A-ZeX/A-Z_eXam/releases/latest",
   "note": "Sua cloud_exam_url hoac template_sheet_copy_url tren GitHub A-ZeX/A-Z_eXam -> toan bo file EXE A-ZeX da phat hanh se tu dong cap nhat khong can dong goi lai!"
 }
